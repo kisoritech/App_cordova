@@ -1,0 +1,50 @@
+<!-- www/login.html -->
+<div class="page no-navbar no-toolbar login-page">
+  <div class="page-content login-content">
+    
+    <!-- Logo -->
+    <div class="block text-align-center login-logo">
+      <img src="img/logo.png" alt="Logo Jose Decorando" style="max-width: 150px;" />
+    </div>
+
+    <!-- Caixa de Login -->
+    <div class="block login-box">
+      <h2 class="text-align-center">Bem-vindo!</h2>
+
+      <form id="form-login">
+        <div class="list no-hairlines-md">
+          <ul>
+            <!-- Campo E-mail -->
+            <li class="item-content item-input">
+              <div class="item-inner">
+                <div class="item-title item-label">Email</div>
+                <div class="item-input-wrap">
+                  <input type="email" name="email" placeholder="Digite seu e-mail" required />
+                </div>
+              </div>
+            </li>
+
+            <!-- Campo Senha -->
+            <li class="item-content item-input">
+              <div class="item-inner">
+                <div class="item-title item-label">Senha</div>
+                <div class="item-input-wrap">
+                  <input type="password" name="senha" placeholder="Digite sua senha" required />
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Botão Entrar -->
+        <div class="block">
+          <button class="button button-fill color-blue" type="submit">Entrar</button>
+        </div>
+
+        <!-- Erros -->
+        <p id="erro-msg" class="text-align-center text-color-red"></p>
+      </form>
+    </div>
+  </div>
+</div>
+

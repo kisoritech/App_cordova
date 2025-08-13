@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Required meta tags-->
+    <meta charset="utf-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <!-- Color theme for statusbar (Android only) -->
+    <meta name="theme-color" content="#2196f3">
+    <!-- Your app title -->
+    <title>Template Tab</title>
+    <!-- Path to Framework7 Library Bundle CSS -->
+    <link rel="stylesheet" href="lib/framework7-bundle.min.css">
+    <!-- CSS PERSONALIZADO PARA MENU-->
+    <link rel="stylesheet" href="css/index.css">
+    <!--Ícones Material Design Remix icon-->
+    <link rel="stylesheet" href="css/remixicon/remixicon.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.materialdesignicons.com/7.2.96/css/materialdesignicons.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- App root element -->
+    <div id="app">
+
+        <div class="page" data-name="carrinho">
+
+            <!--Nav bar-->
+            <div class="nav-top-cart">
+                <a href="/index/"><i class="ri-arrow-left-wide-line"></i></a>
+                <strong><i class="ri-shopping-cart-2-line"></i>Carrinho</strong>
+                <a href="#" class="link popover-open" data-popover=".popover-menu"><i class="ri-more-line"></i></a>
+            </div>
+
+            <div class="popover popover-menu">
+                <div class="popover-angle"></div>
+                <div class="popover-inner">
+                <div class="list">
+                    <ul>
+                    <li>
+                        <a id="esvaziar" href="/dialog/" class="list-button popover-close">
+                            <i class="mdi mdi-broom"></i>
+                            Esvaziar carrinho
+                        </a>
+                    </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+            
+            <!--Pagina scroll-->
+            <div class="page-content">
+                <div id="listaCarrinho">
+                    <!--Item Carrinho-->
+                    <div class="item-carrinho">
+                        <div class="area-img">
+                            <img src="img/default.png">
+                        </div>
+                        <div class="area-details">
+                            <div class="sup">
+                                <span class="name-prod">Iphone</span>
+                                <a class="delete-item" href="#">
+                                    <i class="mdi mdi-close"></i>
+                                </a>
+                            </div>
+                            <div class="midle">
+                                <span> 1TB</span>
+                            </div>
+                            <div class="preco-quantidade">
+                                <span>R$ 1200</span>
+                                <div class="count">
+                                    <a class="minus" href="#">-</a>
+                                    <input readonly class="qtd-item" type="text" value="1">
+                                    <a class="plus" href="#">+</a> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="item-carrinho">
+                        <div class="area-img">
+                            <img src="img/default.png">
+                        </div>
+                        <div class="area-details">
+                            <div class="sup">
+                                <span class="name-prod">Iphone</span>
+                                <a class="delete-item" href="#">
+                                    <i class="mdi mdi-close"></i>
+                                </a>
+                            </div>
+                            <div class="midle">
+                                <span> 1TB</span>
+                            </div>
+                            <div class="preco-quantidade">
+                                <span>R$ 1200</span>
+                                <div class="count">
+                                    <a class="minus" href="#">-</a>
+                                    <input readonly class="qtd-item" type="text" value="1">
+                                    <a class="plus" href="#">+</a> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!--ToolBar-->
+                <div id="toolbarTotais" style="margin-bottom: 110px;" class="toolbar toolbar-bottom">
+                    <div id="totais" class="toolbar-inner display-flex align-item-center justify-content-center">
+                        <div class="margin-top bd-bottom w-80 display-flex justify-content-space-between">
+                            <span>Subtotal: </span>
+                            <span id="subtotal" class="bold">R$ 2400</span>
+                        </div>
+                        <div class="w-80 display-flex justify-content-space-between">
+                            <span>Frete: </span>
+                            <span class="bold">10%</span>
+                        </div>
+                    </div>
+                </div>
+
+            <!--ToolBar-->
+                <div id="toolbarCheckout" class="toolbar toolbar-bottom">
+                    <div class="toolbar-inner display-flex">
+                        <div class="flex-100">
+                            <button class="add-cart">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!-- Path to Framework7 Library Bundle JS-->
+    <script type="text/javascript" src="lib/framework7-bundle.min.js"></script>
+	<!-- jQuery -->
+	<script type="text/javascript" src="lib/jquery-3.7.0.min.js"></script>	
+    <!-- Roteamento do app-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script type="text/javascript" src="js/routes.js"></script>
+    <script src="cordova.js"></script>
+</body>
+
+</html>

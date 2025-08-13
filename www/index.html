@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#2196f3">
+  <title>Jose Decorando</title>
+
+  <!-- Framework7 Core CSS -->
+  <link rel="stylesheet" href="lib/framework7-bundle.min.css">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="css/remixicon/remixicon.css">
+  <link href="https://cdn.materialdesignicons.com/7.2.96/css/materialdesignicons.min.css" rel="stylesheet">
+
+  <!-- Seus estilos -->
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/detalhes.css">
+  <link rel="stylesheet" href="css/carrinho.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+  <!-- App root -->
+  <div id="app">
+    <!-- Main View -->
+    <div class="view view-main">
+      <div class="page" data-name="index">
+
+        <!-- Navbar -->
+        <div class="navbar custom-navbar">
+          <div class="navbar-inner">
+            <div class="title">Jose Decorando</div>
+            <div class="right">
+              <a class="link icon-only" title="Notificações">
+                <i class="mdi mdi-bell-outline"></i>
+              </a>
+              <img src="perfil_padrao.jpg" alt="Foto do usuário" class="perfil-img" id="abrirPerfil" title="Abrir perfil" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Caixa de informações do perfil -->
+        <div id="perfil-info" class="perfil-info" style="display:none;">
+          <img src="perfil_padrao.jpg" alt="Foto grande do usuário" class="perfil-img-grande" id="img-usuario" />
+          <p id="nome-usuario">Usuário Teste</p>
+          <p id="email-usuario">usuario@email.com</p>
+          <button id="btn-mudar-foto" style="margin-top: 10px; cursor: pointer;">Mudar foto</button>
+          <input type="file" id="input-foto" accept="image/*" style="display:none" />
+        </div>
+
+        <!-- Searchbar -->
+        <form onsubmit="return false;" class="searchbar">
+          <input type="text" id="search" placeholder="Buscar produtos..." autocomplete="off" />
+          <i class="mdi mdi-magnify icone-busca"></i>
+        </form>
+
+        <!-- Conteúdo principal -->
+        <div class="page-content" id="produtos-container">
+          <h2>Produtos</h2>
+          <div class="row" id="produtos">
+            <!-- Produtos renderizados dinamicamente aqui -->
+          </div>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="toolbar toolbar-bottom" id="menuPrincipal">
+          <div class="toolbar-inner">
+            <a href="/index/" class="link tab-link active"><i class="mdi mdi-home"></i><br>Início</a>
+            <a href="/link2/" class="link tab-link"><i class="mdi mdi-cart"></i><br>Carrinho</a>
+            <a href="/link3/" class="link tab-link"><i class="mdi mdi-heart"></i><br>Favoritos</a>
+            <a href="/link4/" class="link tab-link"><i class="mdi mdi-account"></i><br>Perfil</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Framework7 Core JS -->
+  <script src="lib/framework7-bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Scripts customizados -->
+  <script src="js/configLoader.js"></script>
+  <script src="js/routes.js"></script>
+  <script src="js/index.js"></script>
+  <script src="js/perfil.js"></script>
+</body>
+</html>
